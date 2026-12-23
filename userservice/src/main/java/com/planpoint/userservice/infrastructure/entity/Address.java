@@ -8,7 +8,7 @@ import lombok.*;
 @Setter
 @AllArgsConstructor
 @NoArgsConstructor
-@Table(name = "address")
+@Table(name = "addresses")
 @Builder
 public class Address {
     @Id
